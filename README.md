@@ -133,16 +133,6 @@ Discover and manage college events and activities.
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Library Book Search
-A library search system built on searching techniques and tree-based data structures.
-
-![Binary Search](https://img.shields.io/badge/Binary%20Search-0b1220?style=flat-square)
-![Hashing](https://img.shields.io/badge/Hashing-0b1220?style=flat-square)
-![AVL / BST](https://img.shields.io/badge/AVL%20%2F%20BST-0b1220?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
 ### 📖 [BookHub](https://github.com/saleemshabir/BookHub)
 A full-stack online library to explore free books, read supported texts, save titles and track reading progress.
 
@@ -163,8 +153,8 @@ A full-stack online library to explore free books, read supported texts, save ti
 
 <div align="center">
 
-<a href="https://github.com/saleemshabir"><img height="175" src="https://github-readme-stats.vercel.app/api?username=saleemshabir&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=5EEAD4&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub stats" /></a>
-<a href="https://github.com/saleemshabir"><img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saleemshabir&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5EEAD4&text_color=C9D1D9" alt="Top languages" /></a>
+<a href="https://github.com/saleemshabir"><img width="49%" src="https://raw.githubusercontent.com/saleemshabir/saleemshabir/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" /></a>
+<a href="https://github.com/saleemshabir"><img width="49%" src="https://raw.githubusercontent.com/saleemshabir/saleemshabir/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" /></a>
 
 <a href="https://github.com/saleemshabir"><img width="72%" src="https://streak-stats.demolab.com?user=saleemshabir&theme=tokyonight&hide_border=true&background=0D1117&ring=5EEAD4&fire=F59E0B&currStreakLabel=5EEAD4" alt="Streak" /></a>
 
