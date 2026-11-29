@@ -85,6 +85,16 @@ I'm a Computer Science Engineering student from Kashmir with a passion for build
 <tr>
 <td width="50%" valign="top">
 
+### 🧠 [RAG Knowledge Hub](https://github.com/saleemshabir/RAG-knowledgehub)
+A RAG-based knowledge app that ingests PDF documents and answers questions from their content.
+
+![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0b1220?style=flat-square&logo=fastapi&logoColor=009688)
+![RAG](https://img.shields.io/badge/RAG-0b1220?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
 ### ✈️ [Travel Trip Planner](https://github.com/saleemshabir/tripplanner)
 Plan and organize trips through a full-stack web application.
 
@@ -94,6 +104,8 @@ Plan and organize trips through a full-stack web application.
 ![MongoDB](https://img.shields.io/badge/MongoDB-0b1220?style=flat-square&logo=mongodb&logoColor=47A248)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏋️ [Gym Management System](https://github.com/saleemshabir/backendgym)
@@ -106,8 +118,6 @@ Manage members, trainers, memberships, equipment, payments and attendance.
 ![MongoDB](https://img.shields.io/badge/MongoDB-0b1220?style=flat-square&logo=mongodb&logoColor=47A248)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎓 [Campus Connect](https://github.com/saleemshabir/mernProjectatest)
@@ -119,6 +129,8 @@ Discover and manage college events and activities.
 ![CSS](https://img.shields.io/badge/CSS-0b1220?style=flat-square&logo=css3&logoColor=1572B6)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 Library Book Search
@@ -129,27 +141,15 @@ A library search system built on searching techniques and tree-based data struct
 ![AVL / BST](https://img.shields.io/badge/AVL%20%2F%20BST-0b1220?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 📖 BookHub
+### 📖 [BookHub](https://github.com/saleemshabir/BookHub)
 A full-stack online library to explore free books, read supported texts, save titles and track reading progress.
 
 ![React](https://img.shields.io/badge/React-0b1220?style=flat-square&logo=react&logoColor=61DAFB)
 ![Express](https://img.shields.io/badge/Express-0b1220?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0b1220?style=flat-square&logo=mongodb&logoColor=47A248)
 ![JWT](https://img.shields.io/badge/JWT-0b1220?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌸 Flower Shop Website
-A flower-themed website focused on visual design and interactive frontend experiences.
-
-![HTML](https://img.shields.io/badge/HTML-0b1220?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-0b1220?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1220?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 </td>
 </tr>
