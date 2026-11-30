@@ -211,15 +211,6 @@ Explore my repositories to see more of my work, experiments and learning project
 
 ---
 
-## Beyond Coding
-
-- 🏏 Cricket
-- 🏐 Volleyball
-- 📚 Learning new technologies
-- 🌱 Personal growth and continuous learning
-
----
-
 <div align="center">
 
 ### Let's Connect
