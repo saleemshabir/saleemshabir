@@ -33,7 +33,7 @@
 
 ## About Me
 
-I'm Saleem Shabir, a Computer Science and Engineering student from Kashmir, India, interested in building practical software applications and exploring emerging technologies.
+I'm Saleem Shabir, a Computer Science and Engineering student, interested in building practical software applications and exploring emerging technologies.
 
 Currently focused on developing my skills in full-stack web development, backend engineering and AI-powered applications.
 
